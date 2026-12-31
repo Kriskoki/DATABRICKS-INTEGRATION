@@ -1,4 +1,0 @@
--- Databricks notebook source
--- MAGIC %python
--- MAGIC print("hello_world")
--- MAGIC print("krishna")
